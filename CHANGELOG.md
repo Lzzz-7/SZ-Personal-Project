@@ -106,7 +106,7 @@ the following form: YYYY.0M.0D.
 
 - Changed design to include two interfaces, HourlyTaskSchedulerKernel and HourlyTaskScheduler.
 
-## 2025.10.23
+## 2025.11.7
 
 ### Added
 
