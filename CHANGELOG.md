@@ -121,3 +121,9 @@ the following form: YYYY.0M.0D.
 ### Added
 
 - Designed a kernel class implementing the kernel methods.
+
+## 2025.12.10
+
+### Added
+- A Complete test plan for all methods of the component.
+- Two use cases for the task scheduler.
