@@ -1,25 +1,25 @@
 import javax.sound.midi.Sequence;
 
 public abstract class HourlyTaskScheduleAbstract
-        implements HourlyTaskScheduler {
+        extends HourlyTaskScheduleKernel {
     public void printTasks(int h) {
-        System.out.print("During the time at " + h + ":00, you have ");
+        out.print("Tasks at " + h + ":00: ");
         if (this.hasKey(h)) {
             Sequence<String> tasks = this.value(h);
             for (int i = 0; i < tasks.length(); i++) {
-                System.out.print(tasks.entry(i) + ", ");
+                out.print(tasks.entry(i) + ", ");
             }
         } else {
-            System.out.print("no plans ");
+            out.print("no plans ");
         }
-        System.out.println("to do.");
+        out.println(".");
     }
 
     public void printAllScheduledTasks() {
         for (int h = 0; h < 24; h++) {
             this.printTasks(h);
         }
-    }s
+    }
 
     public void remove(Task t) {
         for (int i = (int) t.startTime(); i <= (int) t.endTime(); i++) {
