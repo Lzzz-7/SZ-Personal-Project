@@ -1,5 +1,7 @@
 import javax.sound.midi.Sequence;
 
+import components.sequence.Sequence1L;
+
 /**
  * Concrete implementation of the HourlyTaskScheduler component.
  *
@@ -16,7 +18,7 @@ import javax.sound.midi.Sequence;
  *                  - The set of all tasks scheduled is the union of all values
  *                  in the map.
  */
-public class HourlyTaskScheduleKernel extends HourlyTaskScheduleAbstract {
+public class HourlyTaskScheduleKernel implements HourlyTaskScheduler {
 
     /**
      * Adds a task name to all relevant hour blocks.
