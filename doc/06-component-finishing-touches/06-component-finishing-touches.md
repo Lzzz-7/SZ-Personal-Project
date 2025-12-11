@@ -1,8 +1,8 @@
 # Portfolio Part 6: Finishing Touches
 
-- **Name**: <!-- TODO: fill with first and last name (e.g., Brutus Buckeye) and delete this comment -->
-- **Dot Number**: <!-- TODO: fill with OSU dot number (e.g., buckeye.17) and delete this comment -->
-- **Due Date**: <!-- TODO: fill out with due date and time (e.g., 10/17 @ 3:10 PM EST) and delete this comment -->
+- **Name**: SING HOI LEO ZHUANG
+- **Dot Number**: Zhuang.328
+- **Due Date**: 2025.12.9
 
 ## Assignment Overview
 
@@ -307,18 +307,18 @@ Take some time to fill them out honestly.
 > complete the portfolio project, how much better (or worse) do you think you
 > understand software development and why?
 
-<!-- TODO: discuss -->
+<!-- TODO: discuss -->Probably. At least I earned some ideas about how the interfaces and classes are layered. However, I am still not sure about how each interface or class should be extended or implemented. Need to do more research.
 
 > Also, did the portfolio project surface any gaps in your own knowledge of
 > software development. If so, what are those gaps and how did you address them?
 
-<!-- TODO: discuss -->
+<!-- TODO: discuss -->Yes. I am not good at creating components. I was more confident when planning, but when I really started soing the thing, I felt like I was lost somehow.
 
 > Finally, as a part of completing the portfolio project, to what extent has
 > your perspective of software development changed, if at all? In other words,
 > is software development something you still enjoy? If not, why not?
 
-<!-- TODO: discuss -->
+<!-- TODO: discuss -->I still like it because it seems challenging to me.
 
 > One of the challenges of completing the portfolio project is picking up a lot
 > of skills on your own. Some of these skills are, of course, software skills.
@@ -326,25 +326,25 @@ Take some time to fill them out honestly.
 > this process. Therefore, the first question is what skills did you pick up
 > through this process?
 
-<!-- TODO: discuss -->
+<!-- TODO: discuss -->I leanred that each protion of a project can be separated from the main branch and be done separately. This would help a lot when a team is creating a program together.
 
 > The follow-up question is: could you rephrase these skills you picked up
 > as bullet points that you could put on a resume? Try it below.
 
-<!-- TODO: discuss -->
+<!-- TODO: discuss -->learned how a program can be divided into parts and be assigned separately through working on a component portfolio project.
 
 > Next, how has working on this project affected your career trajectory?
 > In other words, do you now hate the topic you picked? Or, are you even more
 > interested in it? Both outcomes are valuable to your personal development.
 
-<!-- TODO: discuss -->
+<!-- TODO: discuss -->I do not hate my topic. I think I need to pay more effort on understanding everything.
 
 > Finally, consider the skills you've picked up and your current career
 > trajectory. What are some things you could do to continue on your
 > career trajectory? Also, who are some mentors you could contact to help
 > you stay on your path?
 
-<!-- TODO: discuss -->
+<!-- TODO: discuss -->Do more practices. Try making some components on myself. Call on J. Grifski when getting lost.
 
 ### Changelog
 
